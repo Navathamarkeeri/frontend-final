@@ -1,0 +1,148 @@
+import type { Internship, Resume, SavedInternship } from '@/types';
+
+// Mock internships data
+export const mockInternships: Internship[] = [
+  {
+    id: '1',
+    title: 'Frontend Developer Intern',
+    company: 'TechCorp',
+    location: 'San Francisco, CA',
+    description: 'Join our frontend team to build amazing user interfaces using React, TypeScript, and modern web technologies.',
+    requirements: ['React', 'TypeScript', 'CSS', 'Git'],
+    stipend: 2000,
+    duration: '3 months',
+    workType: 'Remote',
+    companyType: 'Startup',
+    applicationDeadline: new Date('2024-12-31'),
+    postedDate: new Date('2024-01-15'),
+    isActive: true,
+  },
+  {
+    id: '2',
+    title: 'Data Science Intern',
+    company: 'DataFlow Inc',
+    location: 'New York, NY',
+    description: 'Work with our data science team to analyze large datasets and build machine learning models.',
+    requirements: ['Python', 'Machine Learning', 'SQL', 'Statistics'],
+    stipend: 2500,
+    duration: '6 months',
+    workType: 'Hybrid',
+    companyType: 'Enterprise',
+    applicationDeadline: new Date('2024-11-30'),
+    postedDate: new Date('2024-01-10'),
+    isActive: true,
+  },
+  {
+    id: '3',
+    title: 'Mobile App Developer',
+    company: 'AppVentures',
+    location: 'Austin, TX',
+    description: 'Develop cross-platform mobile applications using React Native and Flutter.',
+    requirements: ['React Native', 'Flutter', 'JavaScript', 'Mobile Development'],
+    stipend: 1800,
+    duration: '4 months',
+    workType: 'On-site',
+    companyType: 'Startup',
+    applicationDeadline: new Date('2024-10-15'),
+    postedDate: new Date('2024-01-05'),
+    isActive: true,
+  },
+  {
+    id: '4',
+    title: 'Backend Engineer Intern',
+    company: 'CloudSystems',
+    location: 'Seattle, WA',
+    description: 'Build scalable backend services using Node.js, Python, and cloud technologies.',
+    requirements: ['Node.js', 'Python', 'AWS', 'Docker'],
+    stipend: 2200,
+    duration: '5 months',
+    workType: 'Remote',
+    companyType: 'Enterprise',
+    applicationDeadline: new Date('2024-09-30'),
+    postedDate: new Date('2024-01-01'),
+    isActive: true,
+  },
+  {
+    id: '5',
+    title: 'UX/UI Design Intern',
+    company: 'DesignHub',
+    location: 'Los Angeles, CA',
+    description: 'Create beautiful and intuitive user experiences for web and mobile applications.',
+    requirements: ['Figma', 'Adobe Creative Suite', 'User Research', 'Prototyping'],
+    stipend: 1500,
+    duration: '3 months',
+    workType: 'Hybrid',
+    companyType: 'Agency',
+    applicationDeadline: new Date('2024-08-31'),
+    postedDate: new Date('2023-12-28'),
+    isActive: true,
+  },
+];
+
+// Mock resumes data
+export const mockResumes: Resume[] = [
+  {
+    id: '1',
+    userId: 'mock-user-id',
+    title: 'Software Developer Resume',
+    content: 'Mock resume content for software developer position',
+    createdAt: new Date('2024-01-01'),
+    updatedAt: new Date('2024-01-15'),
+  },
+  {
+    id: '2',
+    userId: 'mock-user-id',
+    title: 'Data Analyst Resume',
+    content: 'Mock resume content for data analyst position',
+    createdAt: new Date('2024-01-10'),
+    updatedAt: new Date('2024-01-20'),
+  },
+];
+
+// Mock saved internships with full internship details
+export const mockSavedInternships = [
+  {
+    id: '1',
+    userId: 'mock-user-id',
+    internshipId: '1',
+    savedAt: new Date('2024-01-16'),
+    internship: {
+      id: '1',
+      title: 'Frontend Developer Intern',
+      company: 'TechCorp',
+      location: 'San Francisco, CA',
+      description: 'Join our frontend team to build amazing user interfaces using React, TypeScript, and modern web technologies.',
+      requirements: ['React', 'TypeScript', 'CSS', 'Git'],
+      stipend: 2000,
+      duration: '3 months',
+      workType: 'Remote',
+      companyType: 'Startup',
+      applicationDeadline: new Date('2024-12-31'),
+      postedDate: new Date('2024-01-15'),
+      isActive: true,
+      skills: ['React', 'TypeScript', 'CSS', 'Git']
+    }
+  },
+  {
+    id: '2',
+    userId: 'mock-user-id',
+    internshipId: '3',
+    savedAt: new Date('2024-01-18'),
+    internship: {
+      id: '3',
+      title: 'Mobile App Developer',
+      company: 'AppVentures',
+      location: 'Austin, TX',
+      description: 'Develop cross-platform mobile applications using React Native and Flutter.',
+      requirements: ['React Native', 'Flutter', 'JavaScript', 'Mobile Development'],
+      stipend: 1800,
+      duration: '4 months',
+      workType: 'On-site',
+      companyType: 'Startup',
+      applicationDeadline: new Date('2024-10-15'),
+      postedDate: new Date('2024-01-05'),
+      isActive: true,
+      skills: ['React Native', 'Flutter', 'JavaScript', 'Mobile Development']
+    }
+  },
+];
